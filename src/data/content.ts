@@ -479,6 +479,15 @@ export const PARTNERS: Partner[] = [
     tagline: 'Da divulgação à fidelização: aprenda a estruturar cada etapa do processo comercial para vender mais, melhorar os resultados e crescer com organização.',
     buttonText: 'Falar no WhatsApp',
   },
+  {
+    id: 'val-nutri',
+    name: 'VALQUÍRIA SANTOS | NUTRICIONISTA CLÍNICA',
+    category: 'Nutricionista Parceira de Marmitarias – Mais valor para o seu negócio!',
+    logoUrl: '/images/partners/val-nutri.png',
+    url: 'https://wa.me/5511943936946?text=Ol%C3%A1%20Valqu%C3%ADria%2C%20estava%20navegando%20no%20site%20da%20Easy%20Byz%20e%20gostaria%20de%20saber%20mais%20sobre%20a%20parceria%20de%20suporte%20nutricional%20para%20a%20minha%20marmitaria%21',
+    tagline: 'Que tal ampliar suas vendas oferecendo marmitas personalizadas com suporte nutricional profissional?\n\nCom essa parceria, sua marmitaria poderá oferecer um serviço diferenciado aos clientes com objetivos ou necessidades nutricionais específicas.\n\nVocê indica meus serviços, eu elaboro o plano alimentar individualizado e sua marmitaria produz as refeições conforme as orientações nutricionais.\n\nUma parceria estratégica para agregar valor, conquistar e fidelizar clientes, além de destacar sua marmitaria no mercado!',
+    buttonText: 'Falar no WhatsApp',
+  },
 ];
 
 export const INSTAGRAM_POSTS = [

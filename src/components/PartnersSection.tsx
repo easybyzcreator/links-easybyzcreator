@@ -69,6 +69,8 @@ export const PartnersSection: React.FC = () => {
                     ? 'scale-110'
                     : partner.id === 'biizhub'
                     ? 'scale-100'
+                    : partner.id === 'val-nutri'
+                    ? 'scale-115'
                     : 'scale-105'
                 }`}
               />

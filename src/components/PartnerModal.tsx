@@ -29,7 +29,7 @@ export const PartnerModal: React.FC<PartnerModalProps> = ({ partner, onClose }) 
           animate={{ scale: 1, opacity: 1, y: 0 }}
           exit={{ scale: 0.9, opacity: 0, y: 20 }}
           transition={{ type: 'spring', damping: 25, stiffness: 300 }}
-          className="relative w-full max-w-sm rounded-3xl bg-[#09090b] border border-[#00f0ff]/40 p-5 sm:p-6 shadow-2xl shadow-[#00f0ff]/15 z-10 overflow-hidden"
+          className="relative w-full max-w-sm max-h-[90vh] overflow-y-auto rounded-3xl bg-[#09090b] border border-[#00f0ff]/40 p-5 sm:p-6 shadow-2xl shadow-[#00f0ff]/15 z-10"
         >
           {/* Subtle Ambient Glow */}
           <div className="absolute -top-20 -right-20 w-40 h-40 bg-[#00f0ff]/15 rounded-full blur-3xl pointer-events-none" />
