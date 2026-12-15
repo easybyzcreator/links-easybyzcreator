@@ -70,11 +70,11 @@ export const PwaInstallBanner: React.FC = () => {
           className="rounded-2xl bg-[#0a0a0a]/95 border border-[#00f0ff]/40 p-3.5 shadow-2xl backdrop-blur-md flex items-center justify-between gap-3"
         >
           <div className="flex items-center gap-3 min-w-0">
-            <div className="w-10 h-10 rounded-xl bg-[#030303] border border-white/10 p-1 flex items-center justify-center shrink-0 shadow-md">
+            <div className="w-10 h-10 rounded-xl bg-[#FAF7F2] border border-[#E2D5C1] p-1 flex items-center justify-center shrink-0 shadow-md">
               <img
-                src={BRAND_INFO.footerLogoUrl}
+                src="/images/branding/pwa-logo-orange.webp"
                 alt="EasyByz App Icon"
-                className="w-full h-full object-contain"
+                className="w-full h-full object-contain rounded-lg"
                 referrerPolicy="no-referrer"
               />
             </div>

@@ -1,15 +1,19 @@
 import React from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { X, ArrowUpRight, CheckCircle2, Sparkles, ExternalLink, MessageCircle } from 'lucide-react';
+import { X, CheckCircle2, ExternalLink, MessageCircle } from 'lucide-react';
 import { Partner } from '../types';
+import { TranslationContent } from '../data/translations';
 
 interface PartnerModalProps {
   partner: Partner | null;
   onClose: () => void;
+  t: TranslationContent;
 }
 
-export const PartnerModal: React.FC<PartnerModalProps> = ({ partner, onClose }) => {
+export const PartnerModal: React.FC<PartnerModalProps> = ({ partner, onClose, t }) => {
   if (!partner) return null;
+
+  const isWhatsapp = partner.url.includes('wa.me') || partner.url.includes('whatsapp');
 
   return (
     <AnimatePresence>
@@ -20,59 +24,54 @@ export const PartnerModal: React.FC<PartnerModalProps> = ({ partner, onClose }) 
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           onClick={onClose}
-          className="absolute inset-0 bg-black/85 backdrop-blur-md"
+          className="absolute inset-0 bg-[#2C2018]/75 backdrop-blur-sm"
         />
 
         {/* Modal Dialog Card */}
         <motion.div
-          initial={{ scale: 0.9, opacity: 0, y: 20 }}
+          initial={{ scale: 0.92, opacity: 0, y: 16 }}
           animate={{ scale: 1, opacity: 1, y: 0 }}
-          exit={{ scale: 0.9, opacity: 0, y: 20 }}
-          transition={{ type: 'spring', damping: 25, stiffness: 300 }}
-          className="relative w-full max-w-sm max-h-[90vh] overflow-y-auto rounded-3xl bg-[#09090b] border border-[#00f0ff]/40 p-5 sm:p-6 shadow-2xl shadow-[#00f0ff]/15 z-10"
+          exit={{ scale: 0.92, opacity: 0, y: 16 }}
+          transition={{ type: 'spring', damping: 26, stiffness: 320 }}
+          className="relative w-full max-w-sm max-h-[90vh] overflow-y-auto rounded-3xl bg-[#FAF7F2] border border-[#D98218]/45 p-5 sm:p-6 shadow-2xl z-10"
         >
-          {/* Subtle Ambient Glow */}
-          <div className="absolute -top-20 -right-20 w-40 h-40 bg-[#00f0ff]/15 rounded-full blur-3xl pointer-events-none" />
-
           {/* Close Button */}
           <button
+            type="button"
             onClick={onClose}
-            className="absolute top-4 right-4 p-2 rounded-full bg-white/10 hover:bg-white/20 text-[#9ca3af] hover:text-white transition-colors cursor-pointer"
-            aria-label="Fechar"
+            className="absolute top-4 right-4 p-2 rounded-full bg-[#EFE7DA] hover:bg-[#E2D5C1] text-[#3A2B22] transition-colors cursor-pointer"
+            aria-label={t.partners.modalBack}
           >
             <X className="w-4 h-4" />
           </button>
 
-          {/* VIP Badge */}
-          <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#00f0ff]/10 border border-[#00f0ff]/30 text-[#00f0ff] text-[10px] font-mono font-bold uppercase tracking-wider mb-4">
-            <Sparkles className="w-3 h-3" />
-            <span>Parceiro Oficial VIP</span>
+          {/* Quiet Header Kicker */}
+          <div className="flex items-center gap-1.5 text-[#D98218] text-[10px] font-bold uppercase tracking-widest mb-4">
+            <CheckCircle2 className="w-3.5 h-3.5" />
+            <span>{t.partners.modalBadge}</span>
           </div>
 
           {/* Large Logo Poster Container */}
-          <div className="relative w-full aspect-square max-w-[200px] mx-auto rounded-2xl bg-white p-4 flex items-center justify-center shadow-lg mb-4">
+          <div className="relative w-full aspect-square max-w-[200px] mx-auto rounded-2xl bg-white border border-[#E5D9C8] p-4 flex items-center justify-center shadow-sm mb-4">
             <img
               src={partner.logoUrl}
               alt={`${partner.name} logo`}
-              className="w-full h-full object-contain filter drop-shadow-md"
+              className="w-full h-full object-contain"
             />
-            <div className="absolute top-2 right-2 w-5 h-5 rounded-full bg-[#030303] border border-[#00f0ff]/80 flex items-center justify-center shadow">
-              <CheckCircle2 className="w-3.5 h-3.5 text-[#00f0ff] fill-[#00f0ff]/20" />
-            </div>
           </div>
 
           {/* Content: Title & Full Category Subtitle */}
           <div className="text-center mb-5">
-            <h3 className="font-heading font-extrabold text-lg sm:text-xl text-white tracking-tight leading-snug">
+            <h3 className="font-heading font-extrabold text-lg sm:text-xl text-[#3A2B22] tracking-tight leading-snug">
               {partner.name}
             </h3>
-            
-            <p className="text-xs sm:text-sm font-mono text-[#00f0ff] font-semibold mt-1.5 leading-relaxed">
+
+            <p className="text-xs sm:text-sm text-[#C97310] font-semibold mt-1.5 leading-relaxed">
               {partner.category}
             </p>
 
             {partner.tagline && (
-              <p className="text-xs text-[#9ca3af] mt-2 leading-relaxed whitespace-pre-line">
+              <p className="text-xs sm:text-[13px] text-[#4A372D] mt-2.5 leading-relaxed whitespace-pre-line">
                 {partner.tagline}
               </p>
             )}
@@ -84,21 +83,25 @@ export const PartnerModal: React.FC<PartnerModalProps> = ({ partner, onClose }) 
               href={partner.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-[#00f0ff] to-[#00c8e0] hover:from-[#38bdf8] hover:to-[#00f0ff] text-black font-extrabold text-xs sm:text-sm tracking-wider uppercase font-mono flex items-center justify-center gap-2 shadow-lg shadow-[#00f0ff]/20 hover:scale-[1.02] active:scale-[0.98] transition-all text-center"
+              className="w-full py-3 px-4 rounded-xl bg-[#D98218] hover:bg-[#C47212] text-white font-extrabold text-xs sm:text-sm tracking-wider uppercase flex items-center justify-center gap-2 shadow-md shadow-[#D98218]/25 hover:scale-[1.01] active:scale-[0.98] transition-all text-center"
             >
-              <span>{partner.buttonText || (partner.url.includes('wa.me') || partner.url.includes('whatsapp') ? 'Falar no WhatsApp' : 'Acessar Link Oficial')}</span>
-              {partner.url.includes('wa.me') || partner.url.includes('whatsapp') ? (
-                <MessageCircle className="w-4 h-4 shrink-0 fill-black/20" />
+              <span>
+                {partner.buttonText ||
+                  (isWhatsapp ? t.partners.modalWhatsapp : t.partners.modalWebsite)}
+              </span>
+              {isWhatsapp ? (
+                <MessageCircle className="w-4 h-4 shrink-0" />
               ) : (
                 <ExternalLink className="w-4 h-4 shrink-0" />
               )}
             </a>
 
             <button
+              type="button"
               onClick={onClose}
-              className="w-full py-2.5 px-4 rounded-xl bg-white/5 hover:bg-white/10 text-[#9ca3af] hover:text-white font-mono text-xs transition-colors cursor-pointer"
+              className="w-full py-2.5 px-4 rounded-xl bg-[#EFE7DA] hover:bg-[#E5D9C8] text-[#4A372D] hover:text-[#3A2B22] font-semibold text-xs transition-colors cursor-pointer"
             >
-              Voltar
+              {t.partners.modalBack}
             </button>
           </div>
         </motion.div>

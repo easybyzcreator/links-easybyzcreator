@@ -1,0 +1,17 @@
+{
+  "name": "Easy Byz Creator",
+  "short_name": "EasyByz",
+  "description": "Software sob medida, websites, PWAs, cardápios digitais e sistemas Easy Kioski POS.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#DE8A27",
+  "icons": [
+    {
+      "src": "/images/branding/pwa-logo-orange.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any maskable"
+    }
+  ]
+}
