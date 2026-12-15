@@ -138,11 +138,11 @@ export const EditorialSections: React.FC<EditorialSectionsProps> = ({ t }) => {
 
       {/* 3. STORYTELLING TEXT BLOCK 1 */}
       <section className="px-4 sm:px-6 py-8 bg-[#FAF7F2]">
-        <p className="text-[14px] sm:text-[15px] font-semibold text-[#3A2B22] leading-[1.7]">
+        <p className="text-[14px] sm:text-[15px] font-semibold text-[#3A2B22] leading-[1.7] text-center">
           {t.storyOne.lead}
         </p>
 
-        <p className="mt-3.5 text-[14px] sm:text-[15px] text-[#4A372D] leading-[1.7]">
+        <p className="mt-3.5 text-[14px] sm:text-[15px] text-[#4A372D] leading-[1.7] text-center">
           {t.storyOne.body}
         </p>
 
@@ -231,11 +231,11 @@ export const EditorialSections: React.FC<EditorialSectionsProps> = ({ t }) => {
 
       {/* 5. STORYTELLING TEXT BLOCK 2 + STRATEGIC HIRE CTA */}
       <section className="px-4 sm:px-6 py-8 bg-[#FAF7F2]">
-        <p className="text-[14px] sm:text-[15px] font-semibold text-[#3A2B22] leading-[1.7]">
+        <p className="text-[14px] sm:text-[15px] font-semibold text-[#3A2B22] leading-[1.7] text-center">
           {t.storyTwo.lead}
         </p>
 
-        <p className="mt-3.5 text-[14px] sm:text-[15px] text-[#4A372D] leading-[1.7]">
+        <p className="mt-3.5 text-[14px] sm:text-[15px] text-[#4A372D] leading-[1.7] text-center">
           {t.storyTwo.body}
         </p>
 
@@ -256,8 +256,9 @@ export const EditorialSections: React.FC<EditorialSectionsProps> = ({ t }) => {
 
         {/* Strategic CTA Card 4 */}
         <div className="mt-6 rounded-2xl bg-[#F2ECE1] border border-[#D98218]/35 p-4 sm:p-5 text-center shadow-sm">
-          <p className="text-xs sm:text-[13px] font-bold text-[#3A2B22] mb-3.5">
-            {t.ctas.contractTitle}
+          <p className="text-[15px] sm:text-[17px] font-bold text-[#3A2B22] mb-3.5 leading-snug">
+            <span className="block">{t.ctas.contractTitleLine1}</span>
+            <span className="block">{t.ctas.contractTitleLine2}</span>
           </p>
           <CenteredTwoLineButton
             href={t.ctas.contractUrl}
@@ -299,7 +300,7 @@ export const EditorialSections: React.FC<EditorialSectionsProps> = ({ t }) => {
             </p>
           </div>
 
-          <div className="mt-5 space-y-4 text-[14px] sm:text-[15px] text-[#4A372D] leading-[1.7]">
+          <div className="mt-5 space-y-4 text-[14px] sm:text-[15px] text-[#4A372D] leading-[1.7] text-center">
             <p>{t.leadership.p1}</p>
             <p>{t.leadership.p2}</p>
           </div>

@@ -29,7 +29,8 @@ export interface TranslationContent {
     eventsLine1: string;
     eventsLine2: string;
     eventsUrl: string;
-    contractTitle: string;
+    contractTitleLine1: string;
+    contractTitleLine2: string;
     contractLine1: string;
     contractLine2: string;
     contractUrl: string;
@@ -140,7 +141,8 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       eventsLine1: 'Preciso de um sistema de auto',
       eventsLine2: 'atendimento para o meu negócio',
       eventsUrl: 'https://wa.me/18038889018?text=Ol%C3%A1%20Pati%2C%20estava%20navegando%20no%20link%20da%20bio%20e%20preciso%20de%20um%20sistema%20de%20autoatendimento%20para%20o%20meu%20neg%C3%B3cio!',
-      contractTitle: 'Pronto para ter um sistema com a cara do seu negócio?',
+      contractTitleLine1: 'Pronto para ter um sistema',
+      contractTitleLine2: 'com a cara do seu negócio?',
       contractLine1: 'Contratar Agora',
       contractLine2: 'Falar no WhatsApp',
       contractUrl: 'https://wa.me/18038889018?text=Ol%C3%A1%20Pati%2C%20estava%20navegando%20no%20link%20da%20bio%20da%20Easy%20Byz%20e%20gostaria%20de%20contratar%20um%20servi%C3%A7o%20ou%20sistema%20sob%20medida!',
@@ -287,7 +289,8 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       eventsLine1: 'I Need a Self-Service',
       eventsLine2: 'System for My Business',
       eventsUrl: 'https://wa.me/18038889018?text=Hello%20Pati%2C%20I%20saw%20your%20bio%20link%20and%20I%20need%20a%20self-service%20system%20for%20my%20business!',
-      contractTitle: 'Ready to launch a system tailored to your business?',
+      contractTitleLine1: 'Ready to launch a system',
+      contractTitleLine2: 'tailored to your business?',
       contractLine1: 'Hire Now',
       contractLine2: 'Chat on WhatsApp',
       contractUrl: 'https://wa.me/18038889018?text=Hello%20Pati%2C%20I%20was%20browsing%20the%20Easy%20Byz%20bio%20link%20and%20would%20like%20to%20hire%20a%20custom%20service%20or%20system!',
@@ -434,7 +437,8 @@ export const TRANSLATIONS: Record<Language, TranslationContent> = {
       eventsLine1: 'Necesito un Sistema de',
       eventsLine2: 'Autoservicio para Mi Negocio',
       eventsUrl: 'https://wa.me/18038889018?text=%C2%A1Hola%20Pati%2C%20estaba%20navegando%20en%20el%20enlace%20de%20la%20bio%20y%20necesito%20un%20sistema%20de%20autoservicio%20para%20mi%20negocio!',
-      contractTitle: '¿Listo para tener un sistema con la identidad de tu negocio?',
+      contractTitleLine1: '¿Listo para tener un sistema',
+      contractTitleLine2: 'con la identidad de tu negocio?',
       contractLine1: 'Contratar Ahora',
       contractLine2: 'Hablar por WhatsApp',
       contractUrl: 'https://wa.me/18038889018?text=%C2%A1Hola%20Pati%2C%20estaba%20navegando%20en%20el%20enlace%20de%20la%20bio%20de%20Easy%20Byz%20y%20me%20gustar%C3%ADa%20contratar%20un%20servicio%20o%20sistema%20a%20medida!',

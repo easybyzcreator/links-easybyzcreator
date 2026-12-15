@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'motion/react';
-import { Handshake, ArrowUpRight, CheckCircle2 } from 'lucide-react';
+import { Handshake, ArrowUpRight } from 'lucide-react';
 import { PARTNERS } from '../data/content';
 import { Partner } from '../types';
 import { PartnerModal } from './PartnerModal';
@@ -72,9 +72,6 @@ export const PartnersSection: React.FC<PartnersSectionProps> = ({ t }) => {
                     : 'scale-105'
                 }`}
               />
-              <div className="absolute top-1.5 right-1.5 w-4 h-4 rounded-full bg-[#FAF7F2] border border-[#D98218]/60 flex items-center justify-center shadow-sm">
-                <CheckCircle2 className="w-3 h-3 text-[#D98218]" />
-              </div>
             </div>
 
             {/* Title and 3-line Subtitle */}
